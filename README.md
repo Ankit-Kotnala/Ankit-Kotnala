@@ -1,7 +1,3 @@
-<p align="right">
-  <img src="https://komarev.com/ghpvc/?username=ankit-kotnala&color=0e75b6&style=flat" />
-</p>
-
 ## About
 
 - Software Engineer at **Zinnia**
